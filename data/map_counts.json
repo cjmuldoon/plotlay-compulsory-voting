@@ -1,0 +1,39 @@
+{
+ "seats": 94,
+ "exact": 1,
+ "nearest": 64,
+ "town": 15,
+ "none": 14,
+ "total": 94,
+ "left_off": [
+  "Barrier",
+  "Dalley",
+  "Darling",
+  "Lang",
+  "Ballaarat",
+  "Moira",
+  "Northern Melbourne",
+  "Southern Melbourne",
+  "Wimmera",
+  "Tasmania",
+  "Darwin",
+  "Nepean",
+  "Coolgardie",
+  "Angas"
+ ],
+ "rows": 1104,
+ "report": {
+  "matched": 80,
+  "table_keys": 80,
+  "unmatched": 0,
+  "loose": [],
+  "unmatched_keys": [],
+  "shapes_without_data": [],
+  "shapes_without_count": 0,
+  "shapes": 80
+ },
+ "credits": [
+  "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+  "Based on ABS data: ASGC 1981 to 2006 Commonwealth and State Electoral Divisions, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 2.5 AU. Simplified, a few names corrected and converted by Plotlay."
+ ]
+}

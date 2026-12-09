@@ -1,0 +1,176 @@
+{
+ "slug": "compulsory-voting",
+ "name": "When voting became compulsory: turnout before and after",
+ "lat": -28.5,
+ "lng": 134.5,
+ "zoom": 4,
+ "basemap": "paper",
+ "open": "analysis",
+ "tables": [
+  {
+   "key": "cvcalendar",
+   "csv": "../compulsory-voting-build/calendar.csv",
+   "name": "Turnout at every lower house general election",
+   "credit": "Plotlay election archive: Australian Electoral Commission (CC BY 4.0); NSW Electoral Commission (CC BY 4.0); Victorian Electoral Commission (CC BY 4.0); Electoral Commission of Queensland; Western Australian Electoral Commission; Electoral Commission of South Australia (CC BY 3.0 AU); Tasmanian Electoral Commission; Northern Territory Electoral Commission; Elections ACT; University of Western Australia, Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0)"
+  },
+  {
+   "key": "cvaligned",
+   "csv": "../compulsory-voting-build/aligned.csv",
+   "name": "Turnout 30 years either side of the first compulsory election",
+   "credit": "Plotlay election archive: Australian Electoral Commission (CC BY 4.0); NSW Electoral Commission (CC BY 4.0); Victorian Electoral Commission (CC BY 4.0); Electoral Commission of Queensland; Western Australian Electoral Commission; Electoral Commission of South Australia (CC BY 3.0 AU); Tasmanian Electoral Commission; Northern Territory Electoral Commission; Elections ACT; University of Western Australia, Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0)",
+   "text": [
+    "panel"
+   ]
+  },
+  {
+   "key": "cvjump",
+   "csv": "../compulsory-voting-build/jump_chart.csv",
+   "name": "Turnout at the last voluntary and first compulsory elections",
+   "credit": "Plotlay election archive: Australian Electoral Commission (CC BY 4.0); NSW Electoral Commission (CC BY 4.0); Victorian Electoral Commission (CC BY 4.0); Electoral Commission of Queensland; Western Australian Electoral Commission; Electoral Commission of South Australia (CC BY 3.0 AU); Tasmanian Electoral Commission; Northern Territory Electoral Commission; Elections ACT; University of Western Australia, Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0)",
+   "text": [
+    "label"
+   ]
+  }
+ ],
+ "charts": [
+  {
+   "table": "cvaligned",
+   "spec": {
+    "type": "line",
+    "x": "years_from_first",
+    "y": [
+     "turnout_pct"
+    ],
+    "spacing": "time",
+    "yMin": 40,
+    "yMax": 100,
+    "marks": [
+     {
+      "at": 0,
+      "label": "First compulsory election",
+      "foot": true
+     }
+    ],
+    "size": "16:9",
+    "title": "Turnout jumped at the first compulsory election, everywhere",
+    "subtitle": "Turnout at lower house general elections, by years before and after each first compulsory election (0)",
+    "credit": "Source: AEC; the electoral commissions of NSW, Victoria, Queensland, WA, SA, Tasmania, the NT and the ACT; UWA Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0). Made in Plotlay.",
+    "format": {
+     "suffix": "%"
+    },
+    "series": "place",
+    "seriesOrder": [
+     "SA",
+     "Federal",
+     "Victoria",
+     "WA",
+     "Tasmania",
+     "Queensland",
+     "NSW"
+    ],
+    "endLabels": true,
+    "yLabel": "Turnout"
+   }
+  },
+  {
+   "table": "cvjump",
+   "spec": {
+    "type": "range",
+    "x": "label",
+    "y": [
+     "Last voluntary",
+     "First compulsory"
+    ],
+    "arrows": true,
+    "sort": "none",
+    "size": "16:9",
+    "xMin": 40,
+    "yMin": 40,
+    "yMax": 100,
+    "title": "SA\u2019s turnout rose 38 points at its first compulsory election, NSW\u2019s 12",
+    "subtitle": "Turnout at the last voluntary and the first compulsory lower house general election, ranked by the rise",
+    "credit": "Source: AEC; the electoral commissions of NSW, Victoria, Queensland, WA, SA, Tasmania, the NT and the ACT; UWA Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0). Made in Plotlay.",
+    "format": {
+     "suffix": "%",
+     "decimals": 1
+    },
+    "spread": true,
+    "spreadLabel": "Rise (points)"
+   }
+  },
+  {
+   "table": "cvcalendar",
+   "spec": {
+    "type": "line",
+    "x": "year",
+    "y": [
+     "turnout_pct"
+    ],
+    "facet": "place",
+    "facetOrder": [
+     "Queensland",
+     "Federal",
+     "Victoria",
+     "NSW",
+     "Tasmania",
+     "WA",
+     "SA",
+     "NT",
+     "ACT"
+    ],
+    "spacing": "time",
+    "yMin": 0,
+    "yMax": 100,
+    "marks": [
+     {
+      "col": "first_under_law",
+      "label": "{first_under_law}",
+      "foot": true
+     }
+    ],
+    "size": "16:9",
+    "title": "From Queensland in 1915 to SA in 1944, turnout settled above 85%",
+    "subtitle": "Turnout at lower house general elections, the first compulsory election marked; NT and ACT assemblies began with voting already compulsory",
+    "credit": "Source: AEC; the electoral commissions of NSW, Victoria, Queensland, WA, SA, Tasmania, the NT and the ACT; UWA Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0). Made in Plotlay."
+   }
+  },
+  {
+   "table": "cvaligned",
+   "spec": {
+    "type": "line",
+    "x": "years_from_first",
+    "y": [
+     "turnout_pct"
+    ],
+    "facet": "panel",
+    "facetOrder": [
+     "SA, 1944",
+     "Federal, 1925",
+     "Victoria, 1927",
+     "WA, 1939",
+     "Tasmania, 1931",
+     "Queensland, 1915",
+     "NSW, 1930"
+    ],
+    "spacing": "time",
+    "yMin": 0,
+    "yMax": 100,
+    "marks": [
+     {
+      "at": 0,
+      "label": "Compulsory",
+      "foot": true
+     }
+    ],
+    "size": "16:9",
+    "title": "Turnout jumped at the first election under every compulsory voting law",
+    "subtitle": "Share of enrolled voters who voted at lower house general elections, by years before and after each first compulsory election (0)",
+    "credit": "Source: AEC; the electoral commissions of NSW, Victoria, Queensland, WA, SA, Tasmania, the NT and the ACT; UWA Australian Elections Database; parliaments of Australia and the states; Wikipedia contributors (CC BY-SA 4.0). Made in Plotlay.",
+    "format": {
+     "suffix": "%"
+    }
+   }
+  }
+ ],
+ "extend": "cv_map.mjs"
+}
