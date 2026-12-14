@@ -32,9 +32,12 @@ The first compulsory election is the first general election after the law, from 
    no enrolment, the enrolment is votes cast over turnout. Queensland to 2009 and the NT to 2008 use the published
    election totals.
 2. The charts were made in Plotlay's Analysis from `data/aligned.csv`, `data/calendar.csv` and the jump table.
-3. The map places every federal seat from 1901 to 1946 with Plotlay's Historical seats, by name: at the seat of the same
-   name in the nearest year Plotlay holds boundaries for (from 1981), or at the suburb or town it is named after.
-   80 of 94 seats are placed; `data/map_counts.json` lists the 14 left off.
+3. The map draws New South Wales's seats in the boundaries in force at each election, 1901 to 1946 (five sets drawn by
+   Plotlay from the Federal Elections Act 1900 (NSW) and the 1906, 1913, 1922 and 1934 proclamations), and the Northern
+   Territory as the whole territory: 35 of the 94 seats. Every other seat is placed by name with
+   Plotlay's Historical seats: at the seat of the same name in the nearest year Plotlay holds boundaries for (from 1981,
+   42 seats), or at the suburb or town it is named after (6). 83 of
+   94 seats are on the map; `data/map_counts.json` lists the 11 left off.
 
 The scripts read Plotlay's election archive, one folder per jurisdiction (`fed`, `nsw`, `vic`, `qld`, `sa`, `wa`, `tas`,
 `nt`, `act`), each with `elections.csv.gz`, `seats.csv.gz`, `candidates/` and `sources.csv.gz`. Download them from
@@ -58,4 +61,5 @@ against a Plotlay checkout (`node scripts/make_example.mjs <plotlay checkout> sc
 
 - Votes cast (formal and informal) over enrolment, summed over the seats with a contest. Seats returned unopposed are left out.
 - Lower houses only. The NT and ACT are left out of the before and after: their assemblies date from 1974 and 1989.
-- On the map a seat of the 1920s sits at a later seat or town of its name: roughly where it was, not its shape.
+- Outside New South Wales and the NT, a seat of the 1920s sits at a later seat or town of its name: roughly where it was,
+  not its shape. The NSW lines leave out Lord Howe Island, and their far west is 5 to 40 km out.

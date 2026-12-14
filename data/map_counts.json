@@ -1,39 +1,182 @@
 {
  "seats": 94,
- "exact": 1,
- "nearest": 64,
- "town": 15,
- "none": 14,
+ "exact": 35,
+ "nearest": 42,
+ "town": 6,
+ "none": 11,
  "total": 94,
+ "exact_detail": {
+  "seats": 35,
+  "rows": 471,
+  "shapes": 137,
+  "sets": [
+   "au-ced-1901",
+   "au-ced-1906",
+   "au-ced-1913",
+   "au-ced-1922",
+   "au-ced-1996",
+   "au-ced-1934"
+  ],
+  "years": [
+   "1901",
+   "1903",
+   "1906",
+   "1910",
+   "1913",
+   "1914",
+   "1917",
+   "1919",
+   "1922",
+   "1925",
+   "1928",
+   "1929",
+   "1931",
+   "1934",
+   "1937",
+   "1940",
+   "1943",
+   "1946"
+  ],
+  "names": [
+   "Barrier",
+   "Barton",
+   "Bland",
+   "Calare",
+   "Canobolas",
+   "Cook",
+   "Cowper",
+   "Dalley",
+   "Darling",
+   "East Sydney",
+   "Eden-Monaro",
+   "Gwydir",
+   "Hume",
+   "Hunter",
+   "Illawarra",
+   "Lang",
+   "Macquarie",
+   "Martin",
+   "Nepean",
+   "New England",
+   "Newcastle",
+   "North Sydney",
+   "Northern Territory",
+   "Parkes",
+   "Parramatta",
+   "Reid",
+   "Richmond",
+   "Riverina",
+   "Robertson",
+   "South Sydney",
+   "Warringah",
+   "Watson",
+   "Wentworth",
+   "Werriwa",
+   "West Sydney"
+  ],
+  "by_year": {
+   "1901": {
+    "on_map": 48,
+    "exact": 25
+   },
+   "1903": {
+    "on_map": 51,
+    "exact": 22
+   },
+   "1906": {
+    "on_map": 60,
+    "exact": 24
+   },
+   "1910": {
+    "on_map": 64,
+    "exact": 25
+   },
+   "1913": {
+    "on_map": 67,
+    "exact": 27
+   },
+   "1914": {
+    "on_map": 59,
+    "exact": 23
+   },
+   "1917": {
+    "on_map": 60,
+    "exact": 23
+   },
+   "1919": {
+    "on_map": 67,
+    "exact": 26
+   },
+   "1922": {
+    "on_map": 65,
+    "exact": 26
+   },
+   "1925": {
+    "on_map": 69,
+    "exact": 29
+   },
+   "1928": {
+    "on_map": 58,
+    "exact": 25
+   },
+   "1929": {
+    "on_map": 61,
+    "exact": 25
+   },
+   "1931": {
+    "on_map": 66,
+    "exact": 29
+   },
+   "1934": {
+    "on_map": 69,
+    "exact": 29
+   },
+   "1937": {
+    "on_map": 66,
+    "exact": 27
+   },
+   "1940": {
+    "on_map": 69,
+    "exact": 29
+   },
+   "1943": {
+    "on_map": 69,
+    "exact": 28
+   },
+   "1946": {
+    "on_map": 70,
+    "exact": 29
+   }
+  }
+ },
+ "all_rows": 1237,
  "left_off": [
-  "Barrier",
-  "Dalley",
-  "Darling",
-  "Lang",
   "Ballaarat",
+  "Bourke",
   "Moira",
   "Northern Melbourne",
   "Southern Melbourne",
   "Wimmera",
+  "Yarra",
   "Tasmania",
   "Darwin",
-  "Nepean",
   "Coolgardie",
   "Angas"
  ],
- "rows": 1104,
+ "rows": 1138,
  "report": {
-  "matched": 80,
-  "table_keys": 80,
+  "matched": 185,
+  "table_keys": 185,
   "unmatched": 0,
   "loose": [],
   "unmatched_keys": [],
   "shapes_without_data": [],
   "shapes_without_count": 0,
-  "shapes": 80
+  "shapes": 185
  },
  "credits": [
-  "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
-  "Based on ABS data: ASGC 1981 to 2006 Commonwealth and State Electoral Divisions, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 2.5 AU. Simplified, a few names corrected and converted by Plotlay."
+  "Drawn by Plotlay from the electoral division proclamations in the Commonwealth Gazette, over NSW Spatial Services parishes, counties, watercourses, roads and railways (portal.spatial.nsw.gov.au), CC BY 4.0; ranges from Geoscience Australia ground heights via Mapterhorn (mapterhorn.com/attribution), CC BY 4.0.",
+  "Based on ABS data: ASGC 1981 to 2006 Commonwealth and State Electoral Divisions, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 2.5 AU. Simplified, a few names corrected and converted by Plotlay.",
+  "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay."
  ]
 }

@@ -9,7 +9,8 @@ DATA (data/)
   day digitised by the National Library of Australia (Trove); Dean Jaensch, History of South Australian Elections
   1857-2006 (State Electoral Office of South Australia); and Wikipedia contributors (CC BY-SA 4.0). Each source and its
   terms is listed in data/sources.csv.
-  Seat positions: Australian Bureau of Statistics, electoral divisions (CC BY 2.5 AU, CC BY 4.0) and suburbs and localities (CC BY 4.0).
+  New South Wales seat boundaries, 1901 to 1946: drawn by Plotlay from the Acts and proclamations, over NSW Spatial Services layers (CC BY 4.0).
+  Other seat positions: Australian Bureau of Statistics, electoral divisions (CC BY 2.5 AU, CC BY 4.0) and suburbs and localities (CC BY 4.0).
   Because parts come from Wikipedia (CC BY-SA 4.0), the derived tables are shared under CC BY-SA 4.0 (LICENSE-DATA).
   Please credit: "Australian electoral commissions and parliaments; UWA Australian Elections Database; Wikipedia
   contributors (CC BY-SA 4.0); compiled by Plotlay (getplotlay.com)".
